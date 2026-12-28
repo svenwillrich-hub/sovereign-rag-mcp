@@ -1,0 +1,35 @@
+# question | expected passage. "-" means: the handbook does not answer this.
+How much may a hotel in London cost? | travel#hotel-costs
+What do I get for driving my own car? | travel#own-car
+How many vacation days do I have? | leave#annual-leave
+Until when can I use last year's holidays? | leave#annual-leave
+When do I need a doctor's certificate? | leave#illness
+I am getting married, do I get time off? | leave#special-occasions
+Can I take a long unpaid break? | leave#sabbatical
+How often may I work from home? | remote#days-at-home
+Can I work from Spain for two weeks? | remote#abroad
+Who pays for my home internet? | remote#internet
+How long must a password be? | security#passwords
+My phone was stolen, what now? | security#lost-devices
+I clicked on a strange link | security#phishing
+May I plug in a private USB stick? | security#usb-sticks
+Which AI tools am I allowed to use? | ai#approved-assistants
+Can I put customer data into a chatbot? | ai#confidential-data
+Do we have to mark AI generated pictures? | ai#labelling
+We want software that ranks job applicants. Who must agree? | ai#high-risk-use
+How long do we keep invoices? | data#retention
+Who decides about access to a data product? | data#ownership
+A number in the report is wrong. Whom do I tell? | data#quality-issues
+What can a team lead approve without asking? | purchasing#limits
+How many offers do I need for 20,000 EUR? | purchasing#quotes
+May I install a free tool myself? | purchasing#software
+How long is the probation period? | onboarding#probation
+Who helps me when I am new? | onboarding#buddy
+How much can I spend on courses? | learning#budget
+What happens if I fail an exam? | learning#certificates
+Where can I charge my electric car? | facilities#parking
+Where do we meet when there is a fire? | facilities#fire-alarm
+Does the company offer a pension plan? | -
+What is on the canteen menu today? | -
+Who won the football match? | -
+What does a senior consultant earn? | -
